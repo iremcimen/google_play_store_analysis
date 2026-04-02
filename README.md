@@ -122,8 +122,8 @@ The primary aim is to transform raw, inconsistent data into a clean and analyzab
 ## 🛠️ Technologies Used
 
 - Python
-- Pandas
 - NumPy
+- Pandas
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
